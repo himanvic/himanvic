@@ -21,7 +21,7 @@
 <text x="118" y="96" font-size="12.5" fill="#9FB6D9">Student-built Indian Railways information website</text>
 <text x="118" y="115" font-size="12.5" fill="#9FB6D9">featuring live train status, station-to-station...</text>
 <circle cx="124" cy="147" r="4" fill="#67E8F9" filter="url(#gl)"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
-<text x="136" y="151" font-size="10" letter-spacing="2" fill="#67E8F9">JAVASCRIPT // STARS 0 // PUSHED 2026-11-</text>
+<text x="136" y="151" font-size="10" letter-spacing="2" fill="#67E8F9">JAVASCRIPT // STARS 0 // PUSHED 2026-12-</text>
 <text x="530" y="151" font-size="10" letter-spacing="2" fill="#E0FCFF" text-anchor="end">OPEN</text>
 <path d="M538 146h14m-5-5 5 5-5 5" fill="none" stroke="#67E8F9" stroke-width="2"><animateTransform attributeName="transform" type="translate" values="0 0;5 0;0 0" dur="1.2s" repeatCount="indefinite"/></path>
 </g>
