@@ -66,8 +66,6 @@ Learning by building. Shipping one project at a time.
 
 ---
 
-<img align="right" width="175" src="./assets/rocket-mars-journey.gif" alt="A small rocket launches from the bottom, follows the right edge and curves toward Mars, where an astronaut plants the H flag" />
-
 <div align="center">
   <sub>Still learning. Still building.</sub>
 </div>
