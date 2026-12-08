@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="110" viewBox="0 0 280 110" role="img" aria-label="Quantum Shift">
+  <defs>
+    <linearGradient id="cardBgQuantum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#15102E"/>
+    </linearGradient>
+    <linearGradient id="qAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="278" height="108" rx="14" fill="url(#cardBgQuantum)" stroke="#312E81" stroke-width="1.3"/>
+
+  <rect x="14" y="23" width="60" height="64" rx="12" fill="#13122B" stroke="#312E81" stroke-width="1"/>
+
+  <g transform="translate(26, 36)">
+    <polygon points="18,2 34,18 18,34 2,18" fill="none" stroke="url(#qAccent)" stroke-width="2.2"/>
+    <polygon points="18,9 26,18 18,27 10,18" fill="url(#qAccent)"/>
+    <line x1="2" y1="18" x2="8" y2="18" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="28" y1="18" x2="34" y2="18" stroke="#A855F7" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <text x="86" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Quantum Shift</text>
+  <text x="86" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8">C++20 WASM 3D runner.</text>
+
+  <g transform="translate(244, 76)">
+    <path d="M0 6h16m-5-5 5 5-5 5" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

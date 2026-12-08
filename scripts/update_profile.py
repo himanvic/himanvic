@@ -41,6 +41,10 @@ THEMES = {
 
 # Fallback ONLY: the descriptions you wrote yourself in your README.
 SEED = [
+    {"name": "Pannavicweb", "description": "Offline-first PDF, Office, and image studio running locally in your browser with WebAssembly.",
+     "homepage": "https://pannavicweb.pages.dev/", "html_url": "https://github.com/himanvic/Pannavicweb"},
+    {"name": "Quantum-Gravity-Shift", "description": "A 3D gravity-flipping sci-fi runner powered by C++20, WebAssembly SIMD, and WebGL2.",
+     "homepage": "https://himanvic.github.io/Quantum-Gravity-Shift/", "html_url": "https://github.com/himanvic/Quantum-Gravity-Shift"},
     {"name": "sanskode", "description": "A local-first coding arcade concept with mini-games and bite-sized programming practice.",
      "homepage": "https://sanskode.pages.dev/", "html_url": "https://github.com/himanvic/sanskode"},
     {"name": "bottelneck.sys", "description": "A laptop-finder experiment focused on organizing device information and workload-oriented recommendations.",
