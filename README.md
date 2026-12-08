@@ -16,7 +16,7 @@ Learning by building. Shipping one project at a time.
 
 <br/>
 
-[Portfolio](https://himanvic.pages.dev/) &bull; [Pannavic Web](https://pannavicweb.pages.dev/) &bull; [Quantum Shift](https://himanvic.github.io/Quantum-Gravity-Shift/) &bull; [Repositories](https://github.com/himanvic?tab=repositories)
+[Repositories](https://github.com/himanvic?tab=repositories)
 
 </div>
 
@@ -38,8 +38,6 @@ Learning by building. Shipping one project at a time.
   &nbsp;&nbsp;
   <img src="./assets/python-logo-spin.gif" width="54" alt="Python rotating logo" />
 </p>
-
-**Live websites:** [Pannavic Web](https://pannavicweb.pages.dev/) &bull; [Quantum Shift](https://himanvic.github.io/Quantum-Gravity-Shift/) &bull; [Mausam India](https://mausam-india.pages.dev/) &bull; [NaradNow](https://naradnow.pages.dev/) &bull; [Portfolio](https://himanvic.pages.dev/)
 
 <br clear="right" />
 
