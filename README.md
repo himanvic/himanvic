@@ -1,3 +1,5 @@
+<img align="right" width="175" src="./assets/rocket-mars-journey.gif" alt="A small rocket launches from the bottom, follows the right edge and curves toward Mars, where an astronaut plants the H flag" />
+
 <div align="center">
 
 # H
@@ -17,8 +19,6 @@ Learning by building. Shipping one project at a time.
 </div>
 
 ---
-
-<img align="right" width="105" src="./assets/rocket-mars-journey.gif" alt="A small rocket launches from the bottom, follows the right edge and curves toward Mars, where an astronaut plants the H flag" />
 
 ## About
 
@@ -65,6 +65,8 @@ Learning by building. Shipping one project at a time.
 </table>
 
 ---
+
+<img align="right" width="175" src="./assets/rocket-mars-journey.gif" alt="A small rocket launches from the bottom, follows the right edge and curves toward Mars, where an astronaut plants the H flag" />
 
 <div align="center">
   <sub>Still learning. Still building.</sub>
