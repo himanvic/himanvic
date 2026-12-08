@@ -11,7 +11,7 @@ Learning by building. Shipping one project at a time.
 <br/>
 
 <a href="https://himanvic.pages.dev/">
-  <img src="./assets/portfolio-cta.gif" width="230" alt="Visit portfolio" />
+  <img src="./assets/btn-portfolio.svg" width="220" alt="Visit portfolio" />
 </a>
 
 <br/>
