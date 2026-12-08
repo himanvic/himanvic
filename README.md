@@ -14,10 +14,6 @@ Learning by building. Shipping one project at a time.
   <img src="./assets/btn-portfolio.svg" width="220" alt="Visit portfolio" />
 </a>
 
-<br/>
-
-[Repositories](https://github.com/himanvic?tab=repositories)
-
 </div>
 
 ---
