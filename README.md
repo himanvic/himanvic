@@ -50,7 +50,7 @@ Learning by building. Shipping one project at a time.
       <a href="https://github.com/himanvic/Quantum-Gravity-Shift"><img src="assets/project-quantum-shift.svg" alt="Quantum Shift" width="100%" /></a>
     </td>
     <td width="33%" align="center">
-      <a href="https://github.com/himanvic/Mausam-India"><img src="assets/project-mausam-india.svg" alt="Mausam India" width="100%" /></a>
+      <a href="https://github.com/himanvic/vayunel/"><img src="assets/project-vayunel.svg" alt="Mausam India" width="100%" /></a>
     </td>
   </tr>
   <tr>
